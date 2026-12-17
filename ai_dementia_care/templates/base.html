@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Care Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <nav class="navbar">
+        <h2 aria-label="AI Cognitive Care">🧠 Memory Care</h2>
+        <div class="nav-links">
+            <a href="/" class="nav-btn btn-1">Home</a>
+            <a href="/games" class="nav-btn btn-2">Games & Relax</a>
+            <a href="/dashboard" class="nav-btn btn-3">Dashboard</a>
+            <button id="darkModeToggle" class="nav-btn btn-4">🌙 Dark Mode</button>
+            <button id="voiceAssistBtn" class="nav-btn btn-5">🎤 Voice Guide</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <div id="connectionStatus" class="status-banner">Online</div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

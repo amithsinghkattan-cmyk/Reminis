@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="glass-card zoom-effect">
+    <h2>Caregiver Dashboard</h2>
+    <p>Track your loved one's daily routine and cognitive progress.</p>
+    
+    <table class="dashboard-table">
+        <thead>
+            <tr>
+                <th>Activity</th>
+                <th>Score / Status</th>
+                <th>Timestamp</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[2] }}</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="3">No recent activity found.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endblock %}

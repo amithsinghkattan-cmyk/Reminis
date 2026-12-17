@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero glass-card zoom-effect">
+    <div class="typewriter-container">
+        <h1 class="typewriter">Welcome to your Memory Assistant.</h1>
+    </div>
+    <p class="large-text">We are here to help you remember, relax, and stay connected.</p>
+    
+    <div class="action-grid">
+        <a href="/games" class="action-card btn-6" onmouseover="speakText('Play Cognitive Games')">
+            <h3>🧩 Play Games</h3>
+            <p>Keep your mind sharp with fun puzzles.</p>
+        </a>
+        <div class="action-card btn-7" onclick="playReminder()" onmouseover="speakText('Check Daily Reminders')">
+            <h3>⏰ Reminders</h3>
+            <p>Time for your 2:00 PM Hydration & Medicine.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

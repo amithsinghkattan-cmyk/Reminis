@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="split-layout">
+    <section class="glass-card zoom-effect">
+        <h2>Memory Recall Game</h2>
+        <p class="large-text" id="game-instruction">Match the colors to train your memory.</p>
+        <button class="game-btn btn-8" onclick="recordGameScore(85)">Simulate High Score (Online Sync)</button>
+        <button class="game-btn btn-9" onclick="recordGameScore(40)">Simulate Low Score (Online Sync)</button>
+        <p id="adaptive-feedback"></p>
+    </section>
+
+    <section class="glass-card zoom-effect relaxation-zone">
+        <h2>Relaxation Zone</h2>
+        <p class="large-text">Breathe in as the circle grows, breathe out as it shrinks.</p>
+        <div class="breathing-circle"></div>
+        <audio id="relaxMusic" loop>
+            <source src="#" type="audio/mpeg">
+        </audio>
+    </section>
+</div>
+{% endblock %}
